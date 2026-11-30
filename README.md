@@ -15,7 +15,7 @@
 </div>
 
 - 👋 Hi, I’m **Raj Gupta**, a Full Stack Developer and CS undergraduate.
-- 🎓 **KIET Group of Institutions (2023–2027)** · CGPA: **7.8**
+- 🎓 **KIET Group of Institutions (2023–2027)** · CGPA: **7.87**
 - 📍 Ghaziabad, India
 - 🧭 Web Development Coordinator at **CPBYTE Club**
 - 🔭 Currently focused on **MERN Stack, TypeScript, REST APIs, cloud deployment, and DSA**
